@@ -80,7 +80,18 @@ function Footer() {
               </motion.a>
             )}
           </div>
-          <div className="flex gap-4 mt-8 mb-4 md:m-0">
+          <div className="flex flex-wrap justify-center gap-4 mt-8 mb-4 md:m-0">
+            <motion.a
+              variants={{
+                hidden: { opacity: 0, scale: 0.4 },
+                visible: { opacity: 1, scale: 1 },
+              }}
+              transition={{ delay: 0 }}
+              className="font-bold text-primary hover:text-primary/50 lg:whitespace-nowrap"
+              href="https://yapplic.com/"
+            >
+              More apps by Yapplic
+            </motion.a>
             {legalLinks.termsAndConditions && (
               <motion.a
                 variants={{
