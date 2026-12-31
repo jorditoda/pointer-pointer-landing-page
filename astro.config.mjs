@@ -1,9 +1,10 @@
 import { defineConfig } from "astro/config";
 import react from "@astrojs/react";
-import tailwind from "@astrojs/tailwind";
 
 // https://astro.build/config
 export default defineConfig({
+  // Keep the spaces between inline elements, as Astro 4 did.
+  compressHTML: true,
   vite: {
     css: {
       preprocessorOptions: {
@@ -13,5 +14,5 @@ export default defineConfig({
       },
     },
   },
-  integrations: [react(), tailwind()],
+  integrations: [react()],
 });
